@@ -1,4 +1,3 @@
-/* Global styles to understand cascading behavior */
 body {
     font-family: Arial, sans-serif;
     background-color: #f4f4f4;
@@ -8,7 +7,6 @@ body {
     padding: 20px;
 }
 
-/* CSS Box Model: margin, border, padding, content */
 section {
     background-color: white;
     margin-bottom: 20px; /* Space outside the element */
@@ -17,17 +15,16 @@ section {
     border-radius: 8px;
 }
 
-/* Improving visual hierarchy */
 h1, h2 {
     color: #2c3e50;
     border-bottom: 2px solid #3498db;
     padding-bottom: 5px;
 }
 
-/* Reusable class-based styling */
 .profile-img {
     border: 5px solid #3498db;
     padding: 5px;
     margin: 10px 0;
     max-width: 100%;
+
 }
